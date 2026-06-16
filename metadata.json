@@ -1,0 +1,6 @@
+{
+  "name": "Sudoku Infinity",
+  "description": "Sudoku Infinity: The Game Master's Arena. A full-stack Sudoku game where a custom Gemini-powered AI Agent acts as the theatrical Game Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
